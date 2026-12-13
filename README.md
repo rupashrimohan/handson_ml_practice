@@ -24,7 +24,9 @@ End-to-end ML implementations, dataset extensions, and model diagnostics inspire
 ## Setup
 
 ```bash
-git clone [https://github.com/](https://github.com/rupashrimohan/handson_ml_practice.git
+git clone https://github.com/rupashrimohan/handson_ml_practice.git
 cd handson_ml_practice
-python -m venv .venv && source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+python -m venv .venv 
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+```

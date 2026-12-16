@@ -1,6 +1,6 @@
 # Hands-On Machine Learning — Chapter 2: End-to-End ML Project
 
-Practice implementation of the **California Housing** regression project from *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow (3rd Edition)* by Aurélien Géron.
+Practice implementation of the **California Housing** regression project from *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow.
 
 ## Project Structure
 

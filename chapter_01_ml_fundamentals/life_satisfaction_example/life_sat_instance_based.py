@@ -6,8 +6,8 @@ from sklearn.neighbors import KNeighborsRegressor
 # download and prepare the data
 root = "https://raw.githubusercontent.com/ageron/data/main/"
 lifesat_data = pd.read_csv(root + "lifesat/lifesat.csv")
-X = lifesat_data[["GDP per capita (USD)"]].values
-y = lifesat_data[["Life satisfaction"]].values
+X = lifesat_data[["GDP per capita (USD)"]].to_numpy()
+y = lifesat_data[["Life satisfaction"]].to_numpy()
 # print(x) # To print the values
 
 # Select a linear model
